@@ -33,6 +33,7 @@
     "prepare": "npm run test",
     "pretest": "npm run build:main && npm run build:loose",
     "test": "node test/run.js",
+    "test:porffor": "node test/test-phase1-utils.js",
     "test:test262": "node bin/run_test262.js"
   },
   "devDependencies": {
